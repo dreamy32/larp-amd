@@ -614,6 +614,12 @@ pub(crate) fn making() -> u64 {
     make::waiting()
 }
 
+/// The line of title threads' waits for pipelines since the last one
+/// (`make::wait_line`), behind the frame line.
+pub(crate) fn wait_line() {
+    make::wait_line();
+}
+
 /// Host pipelines, for the performance panel: made (compiled by the
 /// driver) and loaded from the library since the start; being made now (our
 /// translation and the driver's compile), and queued and not made yet.
